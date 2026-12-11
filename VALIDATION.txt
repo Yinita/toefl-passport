@@ -1,0 +1,51 @@
+直接麦克风录音更新 2026-11-10
+
+voice.test.js：20/20 通过。点击开始/结束、持按松手、pointercancel、权限拒绝及恢复、权限等待时取消、无转写回放与自评、录音最终事件顺序、关闭音轨、导航及Blob URL清理均验证。
+Chrome手机宽度390下使用原生MediaRecorder和假麦克风音轨，实际生成可播放录音，真实CDP触摸持按通过。未验证真实iOS设备或所有浏览器的语音转写服务。
+原有官方题679作答项、238录音引用与原创题228作答项回归检查通过。
+
+完整套题站内版验证（本次更新）
+
+7 套 × 每套97个作答项 =679。315份材料单元，238段官方原声MP3。
+来源：用户本地新托福2026听说读写资料合集。原题、模块、题号、选项和答案逐项转换；官方原声转码供手机播放。
+
+新增 official.test.js：全部315单元/679作答项答案路径、238录音引用、续做、重练、错题重建、写作及口语完成、结果页幂等性检查通过。
+原有原创题 supplement.test.js：81份材料、228个作答项检查通过。
+原有手动成绩登记、同步、自建题库回归测试均完成，错误列表为空。
+独立运行时11项检查通过；真实Chrome手机触摸模式检查全部315份材料无横向溢出，触摸入口导航、写作输入跨刷新恢复与保存最终答案通过。
+录音：238文件全部解码无错误；238地址均返回200+audio/mpeg。手机模式实际播放六种音频任务；暂停、继续、结束、失败重试、导航清理通过。未声称iOS实机测试。
+服务器：15项精确字节范围测试通过；局域网地址返回200，Range前1024字节返回206且长度1024。
+测试依赖：Node24 + jsdom26。系统旧jsdom与Node24的输入事件兼容性有问题，已改用独立安装的jsdom26；真实Chrome验证了原生输入保存。
+新增进度保存在当前浏览器本地；Claude在线AI服务未真实调用，按原有本机自评路径可完成任务。
+
+以下为前一版原创题补充的验证记录：
+
+托福护照 2026-11-09 增强版验证记录
+
+内容：81 份新增材料或独立题，228 个作答项。
+阅读 123（90 个缺词、18 道日常阅读、15 道学术阅读）
+听力 42（18 道回应、6 道对话、6 道通知、12 道讲座）
+写作 30（24 道词块填空、3 个邮件任务、3 个讨论任务）
+口语 33（21 句复述、12 个面试问题）
+全部新增内容均标注原创仿真，不作为 ETS 真题或实考回忆题。
+
+新增题自动测试：PASS。
+校验 12 种题型 × 3 个难度；检查缺词、选项、答案、段落题数、词块重建、稳定编号、追加位置、错题引用、来源标签和离线参考示例。写作示例不被当作唯一正确答案。
+
+原有回归脚本：smoke.test.js、smoke2.test.js、smoke3.test.js、smoke4.test.js、smoke5.test.js、smoke6.test.js、smoke7.test.js、sync.test.js 均完成，错误列表为空。smoke8.test.js 需外部题目文本输入，本次未运行。
+运行环境：Node.js 24 + jsdom；系统 Node.js 12 太旧，运行本项目测试请使用 Node.js 18 或以上版本。
+
+浏览器检查：Google Chrome / Playwright，无 JavaScript 页面错误。检查 1365 像素桌面和 390 像素手机布局；12 个新增题入口、10 个缺词输入框、14 个官方套题下载链接、81 个参考答案材料单元均存在；手机无横向溢出。
+
+来源：22 个外部链接在核查时均返回 HTTP 200，含 7 个 ETS PDF、7 个配套音频 ZIP、官方题型和评分标准、第三方资源页或 PDF。详见 content/source-check-20261109.json。链接访问检查不表示第三方服务永远可用，也不表示对其所有题目做过质量评估。
+
+验证范围：语法与结构、答案路径、页面显示、回归功能和链接可达性。原创题难度没有经过考生实测等值；写作口语示例未经过 ETS 评分。Claude 在线 AI 服务未进行真实调用，回归测试使用模拟服务或本机自评路径；内置音频为浏览器合成语音。
+
+2026-12-11: gentle practice / GitHub portability
+- Clean npm ci completed; npm dependency audit: 0 vulnerabilities at install time.
+- Build and all official/supplement/microphone regression suites passed.
+- 15 motivation cases: 1/3/5 limits, real attempts, Shanghai dates, rest separation, best-score isolation, interview partial work, idempotence.
+- Progress transfer: JSON roundtrip, timestamp/event merge, repeated imports, preview, rollback and malformed data checks passed.
+- Actual mobile Chrome: wrong answer completes mini-session; download JSON and import twice into a fresh context without duplication.
+- 238 MP3 paths, exact 1024-byte ranges, MIME and size validated at /toefl-passport/; dictionary/wordlist and audio playback passed.
+- No horizontal overflow at 320/375/390/768/1280 widths; dark layout inspected.

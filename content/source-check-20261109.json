@@ -1,0 +1,116 @@
+{
+  "checked_at": "2026-11-09",
+  "method": "HTTP HEAD; official links collected from ETS teacher resource page; external resources inspected on publisher sites",
+  "results": [
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-full-length-practice-test-1.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/student-practice-test-1-audio-files.zip",
+      "status": 200,
+      "type": "application/zip"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-full-length-practice-test-2.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/student-practice-test-2-audio-files.zip",
+      "status": 200,
+      "type": "application/zip"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-1.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/teacher-practice-test-1-audio-file.zip",
+      "status": 200,
+      "type": "application/zip"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-2.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/teacher-practice-test-2-audio-file.zip",
+      "status": 200,
+      "type": "application/zip"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-3.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/teacher-practice-test-3-audio.zip",
+      "status": 200,
+      "type": "application/zip"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-4.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/teacher-practice-test-4-audio-files.zip",
+      "status": 200,
+      "type": "application/zip"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-teachers-resources-practice-test-5.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/teacher-practice-test-5-audio-files.zip",
+      "status": 200,
+      "type": "application/zip"
+    },
+    {
+      "url": "https://www.ets.org/toefl/test-takers/ibt/about/content.html?version=after-jan-2026",
+      "status": 200,
+      "type": "text/html;charset=utf-8"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/speaking-rubrics.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/writing-rubrics.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://www.toeflresources.com/practice-questions-for-the-new-toefl-january-2026-and-beyond/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://tstprep.com/free-toefl-resources/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://media.tstprep.com/freebies/2026/toefl-reading-100-questions-freebie-2026.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://media.tstprep.com/freebies/2026/toefl-writing-100-questions-freebie-2026.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://media.tstprep.com/freebies/2026/toefl-speaking-questions-freebie-2026.pdf",
+      "status": 200,
+      "type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "toefl-passport",
+  "private": true,
+  "version": "2.3.0",
+  "scripts": {
+    "build": "python3 src/build.py",
+    "start": "python3 serve.py",
+    "test:official": "cd tests && node official.test.js",
+    "test:supplement": "cd tests && node supplement.test.js",
+    "test": "npm run test:official && npm run test:supplement && npm run test:voice && npm run test:motivation && npm run test:transfer",
+    "test:voice": "cd tests && node voice.test.js",
+    "test:motivation": "cd tests && node motivation.test.js",
+    "test:transfer": "cd tests && node progress-transfer.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

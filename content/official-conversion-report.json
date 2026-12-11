@@ -1,0 +1,18 @@
+{
+  "sets": 7,
+  "units": 315,
+  "response_items": 679,
+  "audio_tracks": 238,
+  "source": "用户本地新托福2026听说读写资料合集",
+  "objective_report": [
+    "t3 listening M1: recovered question numbers dropped by text extraction 11–12 by order",
+    "t3 listening M1: recovered question numbers dropped by text extraction 13–14 by order",
+    "t3 listening M1: recovered question numbers dropped by text extraction 15–18 by order",
+    "t4 listening M1: recovered question numbers dropped by text extraction 11–12 by order",
+    "t4 listening M1: recovered question numbers dropped by text extraction 13–14 by order",
+    "t4 listening M1: recovered question numbers dropped by text extraction 15–18 by order",
+    "t5 listening M1: recovered question numbers dropped by text extraction 11–12 by order",
+    "t5 listening M1: recovered question numbers dropped by text extraction 13–14 by order",
+    "t5 listening M1: recovered question numbers dropped by text extraction 15–18 by order"
+  ]
+}
